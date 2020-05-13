@@ -3,7 +3,7 @@
 
 ### Part I
 
-* [概要](README.md)
+* [概要](wiki/README.md)
 * [项目结构](chapter1/a.md)
 * [Vue编码规范](chapter1/b.md)
 * [编码规范](chapter1/c.md)
